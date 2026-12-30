@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+service-account*.json
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.mdf
+*.ldf
+
+# Raw and processed data (retain placeholder files)
+data/raw/*
+!data/raw/**/
+!data/raw/**/.gitkeep
+data/processed/*
+!data/processed/**/
+!data/processed/**/.gitkeep
+
+# Large local data/model artifacts
+*.zip
+*.7z
+*.parquet
+*.feather
+*.pkl
+*.joblib
+*.h5
+*.pb
+*.onnx
+*.xlsx
+*.xls
+*.pdf
+
+# Do not ignore the project source register
+!docs/source_register.csv
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
